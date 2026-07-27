@@ -1,4 +1,4 @@
-timestamp,station_id,station_name,lon,lat,temperatura_c,radiacion_wm2,pm10_ugm3,estado
+hora,station_id,station_name,lon,lat,temperatura_c,radiacion_wm2,pm10_ugm3,estado
 2026-07-27T09:00:00Z,EST-01,Edificio Central,-78.4935,-0.21,19.5,513.6,29.7,normal
 2026-07-27T09:00:00Z,EST-02,Facultad Ingeniería,-78.494,-0.2096,19.4,513.4,27.6,normal
 2026-07-27T09:00:00Z,EST-03,Biblioteca,-78.493,-0.2104,19.2,411.4,27.2,normal
